@@ -1,0 +1,168 @@
+body{
+  background-color: #FFEFEF;
+  font-family: 'Poppins';
+  margin: 0;
+  line-height: 1.6;
+}
+
+.hero{
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+h1{
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+  color: #ffffff;
+}
+
+p{
+  font: 18px;
+  color: #444444;
+}
+
+.ending p {
+  font-family: 'Handlee', cursive;
+  font-size: 20px;
+  color: white;
+  opacity: 0.9;
+  text-align: center;
+}
+
+.card{
+  background-color: #FFF9F9;
+  border-radius: 15px;
+  padding: 30px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+h2{
+  font-family: 'Poppins', sans-serif;
+  color: #C97B84;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.ending{
+  text-align: center;
+  padding: 50px;
+  font-size: 18px;
+  color: #666666;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-800px); opacity: 0; }
+}
+.heart{
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  font-size: 24px;
+  animation: float 4s linear infinite;
+}
+
+.heart:nth-child(1) {
+  left: 10%;
+  animation-duration: 3s;
+}
+
+.heart:nth-child(2) {
+  left: 25%;
+  animation-duration: 5s;
+}
+
+.heart:nth-child(3) {
+  left: 40%;
+  animation-duration: 4s;
+}
+
+.heart:nth-child(4) {
+  left: 60%;
+  animation-duration: 6s;
+}
+
+.heart:nth-child(5) {
+  left: 75%;
+  animation-duration: 4.5s;
+}
+
+.heart:nth-child(6) {
+  left: 85%;
+  animation-duration: 5.5s;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadein {
+  animation: fadeUp 2s ease forwards;
+}
+
+#valentineContent {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1.5s ease;
+}
+
+#valentineContent.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.burst {
+  position: absolute;
+  font-size: 20px;
+  animation: pop 2s ease forwards;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); opacity: 1; }
+  100% { transform: scale(2) translateY(-100px); opacity: 0; }
+}
+
+body {
+  animation: bgChange 10s infinite alternate;
+}
+
+@keyframes bgChange {
+  0% { background: #ff6fa5; }   /* bright pink */
+  100% { background: #7b2cff; } /* bold romantic purple */
+}
+
+#openBtn {
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#openBtn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
